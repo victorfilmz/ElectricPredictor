@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Electric Predictor</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" />
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                Electric Predictor
+            </a>
+
+            <div>
+                <a class="btn btn-outline-light me-2"
+                       asp-controller="Home"
+                       asp-action="Index">
+                    Home
+                </a>
+
+                <a class="btn btn-outline-warning"
+                       asp-controller="Modes"
+                       asp-action="Index">
+                    Modos
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+
+</body>
+</html>

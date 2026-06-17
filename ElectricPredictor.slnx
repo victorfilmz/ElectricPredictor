@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ElectricPredictor.Core/ElectricPredictor.Core.csproj" Id="b1ac35e2-6d71-4e5c-a000-f6b4b00e1b67" />
+  <Project Path="ElectricPredictor/ElectricPredictor.csproj" />
+</Solution>

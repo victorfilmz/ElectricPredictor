@@ -1,0 +1,70 @@
+﻿@model ElectricPredictor.ViewModels.ConsumptionInputViewModel
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+            <h2>Predictor de Consumo Eléctrico</h2>
+        </div>
+
+        <div class="card-body">
+
+            <form method="post">
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Ingrese los 12 registros
+                    </label>
+
+                    <textarea asp-for="DataInput"
+                              class="form-control"
+                              rows="12"
+                              placeholder="2025-01-01, 300"></textarea>
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-success">
+                    Calcular predicción
+                </button>
+
+            </form>
+
+            <div asp-validation-summary="All"
+                 class="text-danger mt-3"></div>
+
+            @if (ViewBag.Result != null)
+            {
+                <div class="alert alert-info mt-4">
+
+                    <h4>Resultado</h4>
+
+                    <p>
+                        <strong>Modo:</strong>
+                        @ViewBag.Mode
+                    </p>
+
+                    <p>
+                        <strong>Predicción:</strong>
+                        @ViewBag.Result.PredictedValue
+                    </p>
+
+                    <p>
+                        <strong>Tendencia:</strong>
+                        @ViewBag.Result.Trend
+                    </p>
+
+                    <p>
+                        @ViewBag.Result.Message
+                    </p>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</div>
